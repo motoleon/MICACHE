@@ -1,0 +1,168 @@
+{
+  "total_budget_mb": 4096,
+  "intervalo_min": 5,
+  "retardo_inicio_s": 0,
+
+  "memoria": {
+    "usar_solo_libre": true,
+    "reserva_libre_mb": 0,
+    "comprobar_cada_mb": 128,
+	"prioridad_memoria_hilo": 5,
+	"ajuste": { "margen_pct": 5, "histeresis_pct": 5 }
+  },
+  
+  "refresco": {
+	  "no_releer_durante_min": 30,
+	  "max_refresco_mb_por_pasada": 1024
+  },  
+
+"hot": {
+  "enabled": true,
+  "autoarranque_ventana_s": 10,
+  "limpiar_ausentes": true,
+  "budget_mb": 4096,
+  "max_ficheros": 100000,
+  "min_score": 2,
+  "half_life_h": 24,
+  "half_life_dias": 7,
+  "min_size_mb": 0,
+  "max_size_mb": 512,
+  "ext": [],
+   
+  "exclude_exe": [
+    "msmpeng.exe", "searchindexer.exe", "tiworker.exe", "*edge*.exe", "steam.exe", "dlss swapper.exe", "cmd.exe", "scskiller.exe", "*helper*.exe", "*crash*.exe", "*copilot*.exe",
+    "wuaucltcore.exe", "mousocoreworker.exe", "dismhost.exe", "wimserv.exe", "srtasks.exe", "*onedrive*.exe", "*setup*.*", "radeonsoftware.exe", "*update*.exe", "*downloader*.exe",
+    "compattelrunner.exe", "monitor.exe", "cleanmgr.exe", "taskmgr.exe", "perfmon.exe", "nvcontainer.exe", "omencommandcenterbackground.exe", "launcher.exe", "timeout.exe", "dism*.exe"
+  ],
+  
+  "ext_exclude": [
+    ".log", ".tmp", ".zip", ".7z", ".rar", ".bak", ".avi", ".mkv", ".mp4", ".iso",
+    ".old", ".etl", ".lnk", ".ini", ".db", ".db-wal", ".db-shm", ".sqlite", ".msi",
+    ".sqlite-wal", ".json", ".dat",
+    ".dxcache", ".dxcache-shm", ".tbres", ".ldb", ".sav", ".qmlc",
+    ".chm", ".vcxproj", ".sln"
+  ],
+  
+  "exclude": [
+    "*c:\\micache\\*",
+    "*c:\\windows\\*",
+    "*c:\\programdata\\*",
+    "*\\$recycle.bin\\*",
+    "*\\system volume information\\*",
+    "*pagefile.sys*",
+    "*swapfile.sys*",
+    "*:wofcompresseddata",
+    "*\\temp\\*",
+    "*\\logs\\*",
+    "*\\recent\\*",
+    "*startupprofiledata*",
+    "*\\moduleanalysiscache*",
+    "*\\.pioenvs\\*",
+	"*\\.pio\build\\*",
+    "*\\rivatuner statistics server\\sdk\\*",
+    "*\\rivatu~1\\sdk\\*",
+    "*\\msi afterburner\\sdk\\*",
+    "*\\msiaft~1\\sdk\\*",
+	"*contentdeliverymanager*",
+	"*\\hp\\*",
+	"?:\\*:*",
+	
+    "*\\onedrive\\*",
+    "*\\cache2\\*",
+    "*\\cefcache\\*",
+    "*\\ebwebview\\*",
+    "*\\user data\\*",
+    "*\\steam\\htmlcache\\*",
+    "*\\appdata\\local\\steam\\htmlcache\\default\\cache\\cache_data\\*",
+	"*\\roaming\\*",
+
+	"*\\amd\\cnext\\*",
+    "*\\amd\\dxcache\\*",
+    "*\\amd\\dxccache\\*",
+    "*\\amd\\glcache\\*",
+    "*\\amd\\vkcache\\*",
+    "*\\nvidia\\dxcache\\*",
+    "*\\d3dscache\\*",
+	"*\\nvidia corporation\\*",
+	"*c:\\progra~3\\nvidia~1\\*",
+	
+    "*\\windowsapps\\*",
+    "*\\windowspowershell\\*",
+    "*\\microsoft\\windows\\explorer\\*",
+    "*\\appdata\\local\\microsoft\\windows\\inetcache\\*",
+    "*\\appdata\\local\\microsoft\\windows\\webcache\\*",
+    "*\\appdata\\local\\microsoft\\windows\\uselogin\\*",
+    "*\\appdata\\local\\microsoft\\windows\\actioncentercache\\*",
+    "*\\appdata\\local\\microsoft\\windows\\notifications\\*",
+    "*\\appdata\\local\\microsoft\\xboxlive\\authcache\\*",
+    "*\\appdata\\local\\microsoft\\xboxlive\\content\\*",
+    "*\\appdata\\local\\microsoft\\xboxlive\\titlestorage\\*",
+    "*\\appdata\\local\\microsoft\\playready\\*",
+
+    "*\\microsoft\\tokenbroker\\*",
+    "*\\microsoft\\identitycache\\*",
+    "*\\cryptneturlcache\\*",
+    "*\\contentdeliverymanager_cw5n1h2txyewy\\*",
+    "*\\savegames\\*",
+
+    "*\\appdata\\local\\packages\\*\\tempstate\\*",
+    "*\\appdata\\local\\packages\\*\\systemappdata\\*",
+    "*\\appdata\\local\\packages\\*\\localcache\\*",
+    "*\\appdata\\local\\packages\\*\\ac\\*",
+	
+	"*Epic Games*",
+	"*ubisoft*",
+	"*download*"
+  ],
+  
+  "gestionar_tipos": ["EXPLORER", "SESION"],
+  
+  "barrido": {
+  "modo": "ponderar",
+  "min_rutas": 400,
+  "ventana_min": 10,
+  "max_media": 1.5,
+  "max_toques": 2,
+  "peso": 0.1,
+  "permitir_exe": ["python.exe", "pythonw.exe", "esphome.exe", "platformio.exe", "pio.exe", "cmake.exe", "ninja.exe", "7zg.exe",
+  "xtensa-*.exe", "riscv32-*.exe", "arm-none-eabi-*.exe", "cc1.exe", "cc1plus.exe", "ld.exe", "as.exe", "ar.exe", "explorer.exe"]
+  },
+  
+  "perfiles": {
+      "modo": "activo",
+      "max_programas": 60,
+	  "olvido_dias": 7,
+      "min_ejecuciones": 2,
+      "dias_recientes": 30,
+      "incluir_windows": false,
+      "encadenado": true,
+      "min_prob": 0.5,
+      "min_obs": 3,
+      "habitos": true,
+      "min_prob_habito": 0.6,
+      "min_dias_habito": 4,
+      "prioridad_memoria": 5,
+	  "min_lift": 3.0,
+	  "ampliar_con_uso": true
+  }
+
+},
+
+  "rules": [
+    {
+      "name": "ESPHOMEBUILD",
+      "paths": ["C:\\ESPHOMEBUILD"],
+      "priority": 0,
+      "budget_mb": 4096, 
+	  "enabled": false
+    },
+    {
+      "name": "NEURALSCREEN",
+      "paths": ["M:\\DLSS5\\NEURALSCREEN"],
+      "priority": 0,
+      "budget_mb": 4096,
+	  "enabled": false
+    }
+  ]
+}
+
